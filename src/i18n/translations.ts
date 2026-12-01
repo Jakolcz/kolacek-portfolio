@@ -19,7 +19,7 @@ export const translations = {
         // Meta
         'meta.home.description': 'Jakub Koláček — Senior Java Backend Engineer (Spring Boot, Kafka, microservices) with 13+ years of experience. Open to B2B contracts and senior/lead backend roles.',
         'meta.about.description': 'Learn more about Jakub Koláček, a senior Java backend engineer based in Czech Republic with 13+ years of experience in enterprise systems.',
-        'meta.services.description': 'Java backend development, system integration, app maintenance and IoT automation services by Jakub Koláček.',
+        'meta.services.description': 'Java backend development, system integration, app maintenance, IoT automation and vibe-coded codebase cleanup by Jakub Koláček.',
         'meta.projects.description': 'Portfolio of backend development projects by Jakub Koláček — event-driven platforms, identity management, FinTech, enterprise integration and IoT.',
         'meta.contact.description': 'Get in touch with Jakub Koláček for Java backend development, system integration, or consulting services.',
         'meta.privacy.description': 'Privacy Policy and Data Processing information for Jakub Koláček\'s portfolio website.',
@@ -76,6 +76,12 @@ export const translations = {
         'services.card4.sub2.desc': 'Card Reader Integration & Android',
         'services.card4.sub3.title': 'Vision',
         'services.card4.sub3.desc': 'Camera Stream Analysis / YOLO',
+
+        'services.card5.title': 'Vibe-Coded Codebase Cleanup',
+        'services.card5.desc': 'Your app was built fast with AI and it works, but every new feature now breaks something else. I clean up vibe-coded codebases: I merge duplicated logic, replace hand-rolled code with proven libraries, delete dead code and untangle the structure, so you and your AI tools can keep building on it.',
+        'services.card5.tag1': 'Deduplication',
+        'services.card5.tag2': 'Dead Code Removal',
+        'services.card5.tag3': 'Refactoring',
 
         'services.techstack.title': 'TECHNOLOGIES I WORK WITH',
 
@@ -254,7 +260,7 @@ export const translations = {
         // Meta
         'meta.home.description': 'Jakub Koláček — senior Java backend vývojář (Spring Boot, Kafka, mikroslužby) s více než 13 lety zkušeností. K dispozici pro B2B spolupráci i seniorní a vedoucí backendové pozice.',
         'meta.about.description': 'Zjistěte více o Jakubu Koláčkovi, senior Java backend vývojáři z Brna s více než 13 lety zkušeností v enterprise systémech.',
-        'meta.services.description': 'Vývoj Java backendů, systémová integrace, údržba aplikací a IoT automatizace od Jakuba Koláčka.',
+        'meta.services.description': 'Vývoj Java backendů, systémová integrace, údržba aplikací, IoT automatizace a úklid kódu po vibe codingu od Jakuba Koláčka.',
         'meta.projects.description': 'Portfolio backendových projektů Jakuba Koláčka — event-driven platformy, správa identit, FinTech, enterprise integrace a IoT.',
         'meta.contact.description': 'Kontaktujte Jakuba Koláčka ohledně vývoje Java backendů, systémové integrace nebo konzultací.',
         'meta.privacy.description': 'Zásady ochrany osobních údajů a zpracování dat pro webové stránky Jakuba Koláčka.',
@@ -311,6 +317,12 @@ export const translations = {
         'services.card4.sub2.desc': 'Integrace čteček karet & Android',
         'services.card4.sub3.title': 'Vize',
         'services.card4.sub3.desc': 'Analýza kamerového streamu / YOLO',
+
+        'services.card5.title': 'Úklid kódu po vibe codingu',
+        'services.card5.desc': 'Aplikace vznikla rychle s pomocí AI a funguje, jenže každá nová funkce teď rozbije něco jiného. Uklízím kód po vibe codingu: slučuji duplicitní logiku, nahrazuji ručně psaný kód osvědčenými knihovnami, mažu mrtvý kód a zpřehledňuji strukturu, abyste na ní vy i vaše AI nástroje mohli dál stavět.',
+        'services.card5.tag1': 'Odstranění duplicit',
+        'services.card5.tag2': 'Mazání mrtvého kódu',
+        'services.card5.tag3': 'Refaktoring',
 
         'services.techstack.title': 'TECHNOLOGIE, SE KTERÝMI PRACUJI',
 

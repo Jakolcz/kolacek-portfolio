@@ -162,6 +162,35 @@ const t = useTranslations(lang);
       </div>
     </div>
 
+    <!-- Card 5: Vibe-Coded Codebase Cleanup (full width so the 2-column grid stays even) -->
+    <div class="md:col-span-2 group relative bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-8 overflow-hidden hover:border-primary/50 transition-all flex flex-col">
+      <div class="absolute top-0 right-0 p-8 opacity-5 dark:opacity-5 group-hover:opacity-10 dark:group-hover:opacity-10 transition-opacity pointer-events-none">
+        <span class="material-symbols-outlined text-9xl text-primary" data-icon="cleaning_services" aria-hidden="true"></span>
+      </div>
+
+      <div class="mb-6">
+        <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-primary text-2xl" data-icon="cleaning_services" aria-hidden="true"></span>
+        </div>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white font-mono mb-4">{t('services.card5.title')}</h2>
+        <p class="text-zinc-600 dark:text-zinc-400 leading-relaxed mb-8">
+          {t('services.card5.desc')}
+        </p>
+      </div>
+
+      <div class="mt-auto flex flex-wrap gap-2">
+        <span class="px-3 py-1.5 rounded-lg bg-zinc-200 dark:bg-zinc-800 text-slate-900 dark:text-zinc-300 text-sm font-mono border border-zinc-300 dark:border-zinc-700">
+            {t('services.card5.tag1')}
+        </span>
+        <span class="px-3 py-1.5 rounded-lg bg-zinc-200 dark:bg-zinc-800 text-slate-900 dark:text-zinc-300 text-sm font-mono border border-zinc-300 dark:border-zinc-700">
+            {t('services.card5.tag2')}
+        </span>
+        <span class="px-3 py-1.5 rounded-lg bg-zinc-200 dark:bg-zinc-800 text-slate-900 dark:text-zinc-300 text-sm font-mono border border-zinc-300 dark:border-zinc-700">
+            {t('services.card5.tag3')}
+        </span>
+      </div>
+    </div>
+
   </div>
 
   <div class="mt-24 text-center">
